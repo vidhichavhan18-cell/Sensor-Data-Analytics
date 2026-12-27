@@ -1,6 +1,5 @@
 # Sensor-Data-Analytics
 A collection of Python-based Sensor Data Analytics practicals covering data preprocessing, regression, classification, clustering, dimensionality reduction, neural networks, CNN, NLP, and real-world AI &amp; Data Science applications as part of college coursework.
-# Sensor Data Analytics
 
 ## About the Project
 This repository contains practical implementations of **Sensor Data Analytics** concepts performed as part of college coursework. It focuses on analyzing, processing, and interpreting data using Python and various Machine Learning and Artificial Intelligence techniques.
